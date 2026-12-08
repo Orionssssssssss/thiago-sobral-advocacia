@@ -5,9 +5,12 @@
   "type": "module",
   "scripts": {
     "serve": "node scripts/servir.mjs --pasta . --porta 4612",
-    "verify": "node scripts/verificar.mjs --url http://localhost:4612 --saida verificacao"
+    "verify": "node scripts/verificar.mjs --url http://localhost:4612 --saida verificacao",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "devDependencies": {
-    "playwright-core": "^1.52.0"
+    "playwright-core": "^1.52.0",
+    "wrangler": "^4.172.0"
   }
 }

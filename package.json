@@ -1,0 +1,13 @@
+{
+  "name": "thiago-sobral-advocacia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/servir.mjs --pasta . --porta 4612",
+    "verify": "node scripts/verificar.mjs --url http://localhost:4612 --saida verificacao"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}
